@@ -1,0 +1,5 @@
+echo "task3-clean/test-ledger/" >> .gitignore
+echo "*.log" >> .gitignore
+echo "*.db" >> .gitignore
+echo "*.rdb" >> .gitignore
+task3-clean/test-ledger/
